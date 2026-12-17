@@ -92,4 +92,4 @@ $$\mathrm{Var}(R_p(w)) = w^2 \sigma_s^2 + (1-w)^2 \sigma_b^2 + 2 w (1-w)\, \rho\
 
 [4] AKShare 开源财经数据接口库文档[EB/OL]. https://akshare.akfamily.xyz/.
 
-**代码：** 抓取、分析与绘图脚本及 data/、results/ 随本报告压缩包一并提交，可复现（随机种子与参数见第2页）。
+**代码仓库：** https://github.com/Gustar99/probability-final-b7（脚本、数据与结果全部公开，可复现；随机种子与参数见第2页）。
