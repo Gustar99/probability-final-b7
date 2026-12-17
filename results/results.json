@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "assets": {
+      "stock": "沪深300 (sh000300)",
+      "bond": "上证国债指数 (sh000012)"
+    },
+    "source": "新浪财经 via akshare index_zh_daily_sina",
+    "window": [
+      "2006-01-05",
+      "2026-12-16"
+    ],
+    "n_days": 5089,
+    "annualization": 252,
+    "seed": 42,
+    "B_bootstrap": 10000,
+    "N_mc": 200000
+  },
+  "daily_point_estimates": {
+    "mu_stock": 0.00040976864968593566,
+    "mu_bond": 0.00014971544341433715,
+    "sd_stock": 0.01582220085848929,
+    "sd_bond": 0.0005699200942075748,
+    "rho": -0.06350211879432352
+  },
+  "annualized_point_estimates": {
+    "ret_stock_pct": 10.326,
+    "ret_bond_pct": 3.773,
+    "vol_stock_pct": 25.117,
+    "vol_bond_pct": 0.905
+  },
+  "minvar": {
+    "w_star": 0.003563896703486685,
+    "ann_ret_pct": 3.796,
+    "ann_vol_pct": 0.9
+  },
+  "bootstrap_ci_95": {
+    "rho": [
+      -0.10204625870262392,
+      -0.024174981710217102
+    ],
+    "ret_stock_pct": [
+      -0.5501740911341355,
+      21.254994479914295
+    ],
+    "ret_bond_pct": [
+      3.3788141064503767,
+      4.178279184449993
+    ],
+    "vol_stock_pct": [
+      24.253392736632684,
+      25.998041726236004
+    ],
+    "vol_bond_pct": [
+      0.8456917271880073,
+      0.9666981355964618
+    ],
+    "w_star": [
+      0.0020763660104691738,
+      0.005113987861905811
+    ],
+    "minvar_ann_ret_pct": [
+      3.402329366177573,
+      4.201995168509775
+    ],
+    "minvar_ann_vol_pct": [
+      0.8423621103679638,
+      0.9606338021543529
+    ]
+  },
+  "mc_check": {
+    "w": 0.7,
+    "N": 200000,
+    "var_empirical": 0.0001231585223827541,
+    "var_formula": 0.00012245633058411174,
+    "rel_err": 0.005734222112429294
+  },
+  "rolling_corr": {
+    "window_days": 252,
+    "min": -0.40878174339905327,
+    "max": 0.20542386628438714,
+    "q05": -0.33810508681168605,
+    "q95": 0.1554568826216534,
+    "last": 0.04946513512758472,
+    "n_valid": 4838
+  },
+  "subperiod_2016_2026": {
+    "window": [
+      "2016-01-01",
+      "2026-12-16"
+    ],
+    "n_days": 2661,
+    "rho": -0.1248,
+    "ann_ret_stock_pct": 2.447,
+    "ann_ret_bond_pct": 3.92,
+    "ann_vol_stock_pct": 18.941,
+    "ann_vol_bond_pct": 0.685
+  },
+  "comparison_portfolios": [
+    {
+      "label": "全仓股票",
+      "w_stock": 1.0,
+      "ann_ret_pct": 10.326,
+      "ann_vol_pct": 25.117
+    },
+    {
+      "label": "50/50 等权",
+      "w_stock": 0.5,
+      "ann_ret_pct": 7.049,
+      "ann_vol_pct": 12.538
+    },
+    {
+      "label": "最小方差组合",
+      "w_stock": 0.0036,
+      "ann_ret_pct": 3.796,
+      "ann_vol_pct": 0.9
+    },
+    {
+      "label": "全仓债券",
+      "w_stock": 0.0,
+      "ann_ret_pct": 3.773,
+      "ann_vol_pct": 0.905
+    }
+  ],
+  "counterfactual": {
+    "target_ret_7pct": {
+      "w_stock": 0.4924,
+      "ann_vol_pct": 12.348,
+      "stock_only_vol_pct": 25.117,
+      "vol_reduction_pct": 50.84
+    },
+    "5050": {
+      "ann_vol_pct_actual": 12.538,
+      "ann_vol_pct_rho0": 12.567,
+      "ann_vol_pct_high_rho_pair": 24.481
+    }
+  },
+  "diversification_benefit": {
+    "vol_reduction_pct": 96.42,
+    "ret_reduction_pct": 63.24
+  }
+}

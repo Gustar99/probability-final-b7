@@ -1,0 +1,9 @@
+% 紧凑排版：缩小章节标题字号与上下留白（正文 10pt / 1.5 行距 / 页边距 2.5cm 由编译参数控制）
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\sffamily}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.7em}{0.35em}
+% 列表与段落间距收紧
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=1.6em}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{2em}
